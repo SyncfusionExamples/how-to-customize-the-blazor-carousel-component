@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to customize the appearance and behavior of the Syncfusion [Blazor Carousel](https://www.syncfusion.com/blazor-components/blazor-carousel) component in a hosted Blazor WebAssembly application. The implementation focuses on customizing carousel indicators, previous and next navigators, and playback controls through template-based configuration. It also demonstrates how to hide default navigation elements and replace them with tailored user interface elements that better match application design requirements.
+This sample demonstrates how to customize the appearance and behavior of the Syncfusion [Blazor Carousel](https://www.syncfusion.com/blazor-components/blazor-carousel) component in a standalone Blazor WebAssembly application. The implementation focuses on customizing carousel indicators, previous and next navigators, and playback controls through template-based configuration. It also demonstrates how to hide default navigation elements and replace them with tailored user interface elements that better match application design requirements.
 
 The sample is useful for developers who need complete control over Carousel navigation experiences for scenarios such as product galleries, promotional banners, onboarding screens, featured content rotators, and interactive dashboards. The project shows how Syncfusion Carousel templates can be used to create a more engaging and branded user experience while retaining built-in Carousel functionality. 
 
@@ -27,8 +27,8 @@ The sample is useful for developers who need complete control over Carousel navi
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) with .NET 10 support or [Visual Studio Code](https://code.visualstudio.com/) with the C# Dev Kit
 
 ## How to Run the Project
 
@@ -49,7 +49,7 @@ The sample is useful for developers who need complete control over Carousel navi
 
 ```bash
 dotnet restore
-dotnet run
+dotnet run --project CustomizingCarousel.csproj
 ```
 
 4. Open the application URL displayed in the terminal after the application starts successfully.
