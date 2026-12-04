@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates how to customize the appearance and behavior of the Syncfusion [Blazor Carousel](https://www.syncfusion.com/blazor-components/blazor-carousel) component in a standalone Blazor WebAssembly application targeting .NET 10. The implementation focuses on customizing carousel indicators, previous and next navigators, and playback controls through template-based configuration. It also demonstrates how to hide default navigation elements and replace them with tailored user interface elements that better match application design requirements.
+This sample demonstrates how to customize the appearance and behavior of the Syncfusion [Blazor Carousel](https://www.syncfusion.com/blazor-components/blazor-carousel) component in a standalone Blazor WebAssembly application. The implementation focuses on customizing carousel indicators, previous and next navigators, and playback controls through template-based configuration. It also demonstrates how to hide default navigation elements and replace them with tailored user interface elements that better match application design requirements.
 
 The sample is useful for developers who need complete control over Carousel navigation experiences for scenarios such as product galleries, promotional banners, onboarding screens, featured content rotators, and interactive dashboards. The project shows how Syncfusion Carousel templates can be used to create a more engaging and branded user experience while retaining built-in Carousel functionality. 
 
@@ -60,14 +60,6 @@ dotnet run --project CustomizingCarousel.csproj
 - To report an issue specific to this sample, open a GitHub issue in this repository.
 - Relevant documentation: https://blazor.syncfusion.com/documentation/carousel/navigators-and-indicators
 - Online demo: https://blazor.syncfusion.com/demos/carousel/templates
-
-## Expected Sample Output
-
-The primary page displays four destination images in a Syncfusion Carousel. It fades between slides every two seconds, stops at the last slide, and provides custom thumbnail indicators, hover-visible previous/next buttons, and a custom play/pause control.
-
-## Dependency Setup
-
-Restoring packages requires access to NuGet.org. If your Syncfusion license requires runtime key registration, provide your own key according to the Syncfusion licensing documentation; no license key is included in this sample.
 
 ## License
 
